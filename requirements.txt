@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn>=0.30
+chromadb>=0.5
+ollama>=0.4
+httpx
+pytest

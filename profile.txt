@@ -1,0 +1,10 @@
+My name is Alex Rivera (a sample profile; replace it with your own details locally and don't commit them).
+I'm currently learning about cloud computing, AI, and DevOps.
+
+My career goal is to become an AI solutions engineer.
+I'm especially interested in automation, infrastructure as code, and multi-agent systems.
+
+I have experience with Python, JavaScript, AWS, and Docker.
+I'm currently building projects on NextWork to grow my hands-on skills.
+
+For fun, I enjoy hiking, playing guitar, and brewing coffee.

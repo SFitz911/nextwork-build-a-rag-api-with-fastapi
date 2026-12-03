@@ -1,0 +1,12 @@
+$ PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH python embed.py && PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH python -m pytest -q -s -p no:cacheprovider test_app.py; rc=$?; rm -rf chroma_db; exit $rc
+
+Loaded 4 chunks from profile.txt
+Added 4 chunks to the 'personal_profile' collection.
+Test retrieval: For fun, I enjoy hiking, playing guitar, and brewing coffee.
+{'question': 'What is my career goal?', 'answer': 'Based on the context provided, your career goal is to become an AI solutions engineer.', 'context_used': ["My career goal is to become an AI solutions engineer.\nI'm especially interested in automation, infrastructure as code, and multi-agent systems.", "My name is Alex Rivera (a sample profile; replace it with your own details locally and don't commit them).\nI'm currently learning about cloud computing, AI, and DevOps."]}
+.{'question': 'What do I enjoy doing for fun?', 'answer': 'Based on the context provided, you enjoy hiking, playing guitar, and brewing coffee for fun.', 'context_used': ['For fun, I enjoy hiking, playing guitar, and brewing coffee.', "My name is Alex Rivera (a sample profile; replace it with your own details locally and don't commit them).\nI'm currently learning about cloud computing, AI, and DevOps."]}
+.{'question': 'What does Sam study?', 'answer': 'Sam studies coral reefs.', 'context_used': ['Sam is a marine biologist who studies coral reefs.', "Sam's favourite food is ramen."]}
+..
+4 passed in 3.39s
+
+[exit code 0]
